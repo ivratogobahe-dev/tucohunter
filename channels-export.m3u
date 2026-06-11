@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="798795" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 1.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 1 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798795&extension=ts&play_token=QoQDptrtvj
+#EXTINF:-1 tvg-id="798796" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 2.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 2 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798796&extension=ts&play_token=YwlIQlWPU8
+#EXTINF:-1 tvg-id="798797" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 3.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 3 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798797&extension=ts&play_token=su3B8ZhP7O
+#EXTINF:-1 tvg-id="798798" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 4.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 4 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798798&extension=ts&play_token=iuUn19BTEy
+#EXTINF:-1 tvg-id="798799" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 5.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 5 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798799&extension=ts&play_token=G4Xy1UZuD0
+#EXTINF:-1 tvg-id="798800" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 6.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 6 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798800&extension=ts&play_token=XnIhLQSzoX
+#EXTINF:-1 tvg-id="798802" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 7.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 7 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798802&extension=ts&play_token=8X9XiWsCnA
+#EXTINF:-1 tvg-id="798804" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 8.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 8 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798804&extension=ts&play_token=xnjBkvdPPk
+#EXTINF:-1 tvg-id="798805" tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 9.png" group-title="┃AR┃ BEIN SPORTS HEVC",┃AR┃ BEIN SPORTS 9 HEVC
+http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:19:44:33&stream=798805&extension=ts&play_token=7FJfMA5kEb
